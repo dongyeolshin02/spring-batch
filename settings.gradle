@@ -1,0 +1,3 @@
+rootProject.name = 'spring-batch'
+include 'core'
+include 'test-batch'
