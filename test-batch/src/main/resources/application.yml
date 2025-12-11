@@ -4,9 +4,11 @@ spring:
       - "core"
   main:
     allow-bean-definition-overriding: true
+    web-application-type: none
+
 
 logging:
   level:
-    org:
-      springframework:
-        jdbc: debug
+    org.springframework.batch: OFF  # 모든 배치 로그 끄기
+   # org.springframework.jdbc.core.JdbcTemplate: OFF  # ✅ 이것만 추가
+    org.springframework.jdbc: debug

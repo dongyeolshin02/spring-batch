@@ -8,10 +8,10 @@ import org.springframework.context.annotation.Import;
 
 
 @SpringBootApplication
-@EnableBatchProcessing
 @Import(ServiceConfiguration.class)
 public class TestApplication {
     public static void main(String[] args) {
-        SpringApplication.run(TestApplication.class, args);
+        String[] newArgs = new String[]{ "run.id=" + System.currentTimeMillis()};
+        SpringApplication.run(TestApplication.class, newArgs);
     }
 }
